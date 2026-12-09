@@ -16,8 +16,8 @@
     "@aws-sdk/s3-request-presigner": "^3.982.0",
     "@headlessui/react": "^2",
     "@heroicons/react": "^2",
-    "@opentelemetry/instrumentation-aws-sdk": "^0",
-    "@opentelemetry/sdk-node": "0.223.0",
+    "@opentelemetry/instrumentation-aws-sdk": "^0.78.0",
+    "@opentelemetry/sdk-node": "^0.223.0",
     "@vercel/otel": "^2",
     "better-auth": "^1.7",
     "better-sqlite3": "^12",
@@ -41,5 +41,9 @@
     "prettier-plugin-tailwindcss": "^0",
     "tailwindcss": "^4",
     "typescript": "^6"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true,
+    "protobufjs@7.6.6": true
   }
 }
